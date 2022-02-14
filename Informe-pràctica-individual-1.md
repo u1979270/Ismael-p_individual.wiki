@@ -1,0 +1,1 @@
+No he tingut cap problema durant el desenvolupament de la pràctica. Jo ja havia treballat amb anterioritat amb github i altres plataformes similars com gitkraken. Això si, he tocat paràmetres i opcions que no coneixia.
